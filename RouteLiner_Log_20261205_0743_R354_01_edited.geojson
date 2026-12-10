@@ -3,6 +3,11 @@
   "features": [
     {
       "type": "Feature",
+      "properties": {
+        "_color": "#ff0000",
+        "_opacity": 0.8,
+        "_weight": 15
+      },
       "geometry": {
         "type": "LineString",
         "coordinates": [
